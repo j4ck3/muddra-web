@@ -3,4 +3,7 @@ dist
 .astro
 .git
 .env*
-README.md
+*.md
+deploy
+.github
+compose.prod.yml
