@@ -6,6 +6,7 @@ services:
   muddra:
     image: ghcr.io/j4ck3/muddra-web:GIT_SHA
     restart: unless-stopped
+    init: true # passes on the stop signal, so old containers exit at once
     deploy:
       replicas: 3
     environment:
